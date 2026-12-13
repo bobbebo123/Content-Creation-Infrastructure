@@ -92,7 +92,7 @@ Ollama  SearXNG  Ollama      Coqui    ComfyUI       FFmpeg    WhisperX   يدو�
 | [Shotcut](https://github.com/mltframework/shotcut) | مونتاج بواجهة رسومية على ويندوز | GPL-3.0 | 2026-12-12 | 16k |
 | [OBS Studio](https://github.com/obsproject/obs-studio) | تسجيل الشاشة والبث | GPL-2.0 | 2026-12-13 | 81k |
 
-**توليد الفيديو بالـ AI:** Wan 2.2 و HunyuanVideo و CogVideoX و Stable Video Infinity و Hyperframes متوثقين في [`Video_Automation/README.md`](Video_Automation/README.md). خد بالك: كلهم (ما عدا Hyperframes) محتاجين كارت شاشة قوي — التفاصيل والبدائل المجانية مكتوبة هناك.
+**توليد الفيديو بالـ AI:** Wan 2.2 و HunyuanVideo و CogVideoX و Mochi و Stable Video Infinity و Hyperframes متوثقين في [`Video_Automation/README.md`](Video_Automation/README.md). خد بالك: كلهم (ما عدا Hyperframes) محتاجين كارت شاشة قوي — التفاصيل والبدائل المجانية مكتوبة هناك.
 
 ---
 
