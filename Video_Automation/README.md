@@ -51,6 +51,7 @@ bash templates/make_reel.sh images/ voice.wav voice.srt reel.mp4
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | نص → فيديو، وصورة → فيديو | Apache-2.0 | 2026-09-21 | 19.8k |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | نص/صورة → فيديو، وكمان I2V و Avatar (تحريك وش بالصوت) | رخصة Tencent Hunyuan المجتمعية (مجانية بشروط، مش رخصة مفتوحة معتمدة) | 2026-10-08 | 12.9k |
 | [CogVideoX](https://github.com/zai-org/CogVideo) | نص/صورة → فيديو | Apache-2.0 | 2025-11-04 | 13.3k |
+| [Mochi](https://github.com/genmoai/mochi) | نص → فيديو، من Genmo | Apache-2.0 | 2026-10-22 | 3.8k |
 | [Stable Video Infinity](https://github.com/vita-epfl/Stable-Video-Infinity) | فيديو بطول غير محدود (ICLR 2026) | MIT | 2026-09-17 | 2.6k |
 | [Hyperframes](https://github.com/heygen-com/hyperframes) | موشن جرافيكس بالكود: تكتب HTML ويتحوّل MP4 (مش توليد AI) | Apache-2.0 | 2026-12-13 | 102k |
 
