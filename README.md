@@ -19,8 +19,41 @@
 | `Visuals/` | توليد الصور، إزالة الخلفية، تحسين الجودة، معالجة الصور |
 | `Video_Automation/` | المونتاج البرمجي، الترجمة، إنتاج الفيديو |
 | `WORKFLOW.md` | الخط الكامل من الفكرة للريل، أمر ورا أمر |
+| `skills/` | حزمة مهارات Claude Code، مرحلة لكل مهارة، بتتركب بأمر واحد |
 
 كل مجلد فيه `README.md` بيشرح أدواته وإزاي تثبتها، وجواه `templates/` فيها قوالب تشغيل جاهزة.
+
+---
+
+## التسطيب بأمر واحد (Claude Code)
+
+المستودع ده حزمة مهارات: كل مرحلة في الخط ليها مهارة جاهزة، وكل مهارة شايلة القوالب بتاعتها جواها، فبتشتغل لوحدها بعد التسطيب من غير ما تفتح المستودع.
+
+```bash
+npx skills add bobbebo123/Content-Creation-Infrastructure --agent claude-code --yes --global
+```
+
+بعد الأمر ده بتلاقي المهارات الخمسة في `~/.claude/skills/`، وبتنادي عليها في Claude Code بالاسم:
+
+| المهارة | تنادي عليها بـ | بتعمل إيه |
+|---|---|---|
+| `script-writing` | `/script-writing` | سكريبت من موضوع: هوك وجسم وخاتمة، بموديل محلي |
+| `audio-production` | `/audio-production` | تفريغ لـ srt، تعليق صوتي عربي، تنضيف الصوت على -14 LUFS |
+| `visual-generation` | `/visual-generation` | مشاهد من ComfyUI، إزالة خلفية، تكبير بـ Real-ESRGAN |
+| `video-automation` | `/video-automation` | صور + صوت = ريل 1080×1920، وحرق الترجمة |
+| `content-workflow` | `/content-workflow` | الخط كامل من الفكرة للريل الجاهز |
+
+تفاصيل الأمر:
+
+- محتاج Node.js 22.20 أو أحدث.
+- `--global` بتحط المهارات في `~/.claude/skills/` وتفضل متاحة في كل المشاريع. شيلها لو عايز المهارات في مشروع واحد بس (بتنزل في `.claude/skills/` جوه المشروع).
+- `--agent claude-code` بتحدد العميل. من غيرها الـ CLI بيسألك تختار.
+- `--yes` بتخلّي التسطيب يمشي من غير أسئلة، مناسب للسكربتات.
+- عايز تشوف المهارات قبل التسطيب؟ `npx skills add bobbebo123/Content-Creation-Infrastructure --list`.
+- تحديث المهارات بعد أي تعديل في المستودع: `npx skills update`.
+- شيلها بـ `npx skills remove script-writing audio-production visual-generation video-automation content-workflow`.
+
+كل مهارة فيها `SKILL.md` بيبدأ بـ frontmatter فيه `name` و`description` (الوصف بيقول إمتى تُستخدم المهارة)، وبعده المتطلبات والخطوات والأوامر الجاهزة وتشخيص المشاكل.
 
 ---
 
